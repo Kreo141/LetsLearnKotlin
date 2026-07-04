@@ -24,7 +24,24 @@ fun main() {
     index = 0;
 
     print(letsSee)
+
+    var okay: String
 }
+
+class Test(
+    var name: String,
+    var age: Int
+){
+    public override fun toString(): String{
+        return "Test(name='$name', age=$age)"
+    }
+}
+
+open class MyParentClass {
+    val x = 5
+}
+
+class MyChildClass : MyParentClass() {}
 
 // Differences of kotlin java
 
@@ -47,7 +64,7 @@ fun main() {
 // For loop is only (x in <array>), no traditional for(int x = 0; x <...)
 
 /* Ranges
-    - for (chars in 'a'..'x'){println(chars)} - prints the whole alphabet
+    - for (chars in 'a'..'x'){println(chars)}           - prints the whole alphabet
     - for (nums in 5..15){println(nums)}
     - whatever ts is, it finds 2 in the array nums
     val nums = arrayOf(2, 4, 6, 8)
@@ -59,6 +76,12 @@ fun main() {
  */
 
 /* Functions
-    - No return value - fun myFunction(){}
-    - Return value - fun returnOne(): Int {return 1}
+    - No return value                                   - fun myFunction(){}
+    - Return value                                      - fun returnOne(): Int {return 1}
+    - Short Syntax for return value function            - fun returnOne() = 1
+
+    - parameters(param1: String, param2: Int)
  */
+
+// Class - diff is you can just do this shortcut for constructor     - class Car(var brand: String, var model: String, var year: Int)
+// Inheritance - you use open keyword so a class can be overridden   - open class Car{}
